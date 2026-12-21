@@ -16,6 +16,11 @@ updates:
         update-types: [minor, patch]
       majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
+      semver-minor-days: 7
+      semver-patch-days: 3
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly, day: wednesday, time: "01:03", timezone: Europe/Paris }
@@ -24,3 +29,5 @@ updates:
         update-types: [minor, patch]
       actions-majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
